@@ -17,7 +17,7 @@
   * التقاط **شفرات الفيدات (Feeds)** والمزيد من المميزات التي ندعوكم لاستكشافها بأنفسكم!
 
 ### ⚙️ متطلبات التشغيل والتوافق:
-* **الصور المدعومة:** تم التصميم والاختبار الأساسي على صورة **Egami 11.0**، ويعمل بكفاءة عالية على جميع صور عائلة **OE-Alliance** الحديثة مثل (**OpenATV 7.4 / 7.5**، **OpenBh 5.4**، **Pure2**، **OpenDroid**).
+* **الصور المدعومة:** تم التصميم والاختبار الأساسي على صورة **Egami 11.0**، ويعمل بكفاءة عالية على جميع صور عائلة **OE-Alliance** الحديثة مثل (**OpenATV 7.4 / 7.5**، **OpenBh 5.4**، **Pure2**، **OpenDroid**)، بالإضافة إلى **OpenPLi** (Python 3).
 * **إصدار البايثون:** **Python 3** (مختبر على `Python 3.13.12` ومتوافق مع `Python 3.11 / 3.12 / 3.13`). *لا يعمل على صور Python 2 القديمة.*
 * **المعمارية والأجهزة:** مطور على معمارية **`armv7l`** (أجهزة 4K/ARM مثل Novaler 4K Pro و Vu+ 4K و Zgemma و Octagon)، ومتوافق أيضاً مع معماريات **`aarch64`** و **`mipsel`** التي تعمل بصور Python 3.
 
@@ -27,7 +27,6 @@
 ```bash
 wget -O /tmp/NorthAfrica-FHD.tar.gz https://github.com/Altahtooh/NorthAfrica-FHD/raw/main/NorthAfrica-FHD.tar.gz && tar -xzvf /tmp/NorthAfrica-FHD.tar.gz -C / && rm -f /tmp/NorthAfrica-FHD.tar.gz && killall -9 enigma2
 
-```
 
 ---
 
@@ -44,7 +43,7 @@ Welcome to the wonderful world of **Enigma2**! I am excited to present **NorthAf
   * **Feed Keys** grabbing and many more features waiting for you to discover!
 
 ### ⚙️ Compatibility & Requirements:
-* **Supported Images:** Primarily built and tested on **Egami 11.0**, and fully compatible with modern **OE-Alliance** images (**OpenATV 7.4 / 7.5**, **OpenBh 5.4**, **Pure2**, **OpenDroid**).
+* **Supported Images:** Primarily built and tested on **Egami 11.0**, and fully compatible with modern **OE-Alliance** images (**OpenATV 7.4 / 7.5**, **OpenBh 5.4**, **Pure2**, **OpenDroid**), plus **OpenPLi** (Python 3).
 * **Python Version:** **Python 3** (Tested on `Python 3.13.12`; compatible with `Python 3.11 / 3.12 / 3.13`). *Not compatible with legacy Python 2 images.*
 * **Architecture & Boxes:** Built on **`armv7l`** (4K/ARM receivers such as Novaler 4K Pro, Vu+ 4K, Zgemma, Octagon), and also compatible with **`aarch64`** and **`mipsel`** devices running Python 3 images.
 
@@ -53,6 +52,7 @@ Run the following command in Telnet (DCC / PuTTY) to automatically install the s
 
 ```bash
 wget -O /tmp/NorthAfrica-FHD.tar.gz https://github.com/Altahtooh/NorthAfrica-FHD/raw/main/NorthAfrica-FHD.tar.gz && tar -xzvf /tmp/NorthAfrica-FHD.tar.gz -C / && rm -f /tmp/NorthAfrica-FHD.tar.gz && killall -9 enigma2
+
 
 ---
 *Developed by **Naser Basher (Altahtooh)** — Sabratha, Libya 🇱🇾*
